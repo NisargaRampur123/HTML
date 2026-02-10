@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form 2</title>
+</head>
+<body>
+    <form action="">
+        <label for="">First Name:</label>
+        <input type="text" placeholder="First Name" name="fname">
+        <br>
+        <label for="">Last Name:</label>
+        <input type="text" placeholder="Last Name" name="fname">
+        <br>
+        <label for="">Email:</label>
+        <input type="email" placeholder="Enter email" name="email">
+        <br>
+        <label for="">password:</label>
+        <input type="password" placeholder="Password" name="pass">
+        <br>
+        <label for="">Phone Number:</label>
+        <input type="tel" placeholder="Phone number" name="phone">
+        <br>
+        <label for="">Address:</label>
+        <textarea cols="30" rows="4" name="address"></textarea>
+        <br>
+        <label for="">Age:</label>
+        <input type="number" placeholder="Age" name="Age">
+        <br>
+        <label for="">Gender</label>
+        <input type="radio" name="gen" value="male"><label>Male</label>
+        <input type="radio" name="gen" value="Female"><label>Female</label>
+        <input type="radio" name="gen" value="others"><label>others</label>
+        <br>
+        <label for="">DOB</label>
+        <input type="date">
+        <br>
+        <label for="">Nationality:</label>
+        <select name="nation" id="">
+           <option value="India">India</option>
+            <option value="Israil">Israil</option>
+            <option value="USA">USA</option>
+        </select>
+        <label for="">Pincode:</label>
+        <input type="number" placeholder="enter pincode">
+        <br>
+        <label for="">Hobbies:</label>
+        <input type="Checkbox" name="hobby" values="dancing"><label>Dancing</label>
+        <input type="Checkbox" name="hobby" values="Reading"><label>Reading</label>
+        <input type="checkbox" name="hobby" values="singing"><label>Singing</label>
+        <br>
+        <label for="">Upload cv:</label>
+        <input type="file" name="file">
+        <br>
+        <input type="text" list="data">
+        <datalist id="data">
+         <option value="India">India</option>
+            <option value="Israil">Israil</option>
+            <option value="USA">USA</option>
+        </datalist>
+        <br>
+        <input type="range" name="range" id="range"><span id="show"></span>
+        <br>
+
+        <button type="submit">Submit</button>
+        <button tupe="Reset">Reset</button>
+    </form>
+</body>
+</html>

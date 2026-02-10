@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task</title>
+</head>
+<body>
+    <form>
+        <h2 align="center">Application form</h2>
+        <table align="center">
+            <!--    1st row-->
+                <tr>
+                    <td>
+                        <label for="">First Name:</label>
+                        <input type="text">
+                    </td>
+                    <td>
+                        <label for="">Last Name:</label>
+                        <input type="text">
+                    </td>
+                </tr>
+                <!--2nd row-->
+                <tr>
+                    <td>
+                        <label for="">dOB:</label>
+                        <input type="date">
+                    </td>
+                    <td>
+                        <label for="">Age:</label>
+                        <input type="number">
+                    </td>
+                </tr>
+                <!--3rd row-->
+                <tr>
+                    <td>
+                        <label for="">Gender</label>
+                        <select name="Gender" id="">
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                     </td>
+                    <td>
+                        <label for="">Email Address</label>
+                        <input type="mail" placeholder="Enter youe mail">
+                    </td>
+                </tr>
+                <!--4th row-->
+                <tr>
+                    <td colspan="2">
+                        <label for="">Positions Available</label>
+                        <input type="radio" name="Positions" value="jd">Junior Developer
+                         <input type="radio" name="Positions" value="md">Middle Level Developer
+                        <input type="radio" name="Positions" value="sd">Senior Developer
+                    </td>
+                    <!--<td></td>-->
+                </tr>
+                <!--5th row-->
+                <tr>
+                    <td colspan="2">
+                        <label for="">Programming Languages</label>
+                        <input type="checkbox" name="lang" value="java">Java
+                         <input type="checkbox" name="lang" value="js">Java <Script></Script>
+                          <input type="checkbox" name="lang" value="Python">Python
+                    </td>
+                    <!--<td></td>-->
+                </tr>
+                <!--6th row-->
+                <tr>
+                    <td>
+                        <label for="">Password</label>
+                        <input type="text">
+
+                    </td>
+                    <td>
+                        <label for="">Confirm Password</label>
+                        <input type="text">
+                    </td>
+                </tr>
+                <!--7th row-->
+                <tr colspan="2">
+                    <td>
+                        <button type="Submit">Submit</button>
+                    </td>
+                    <td>
+                        <button type="Reset">Reset</button>
+                    </td>
+                </tr>
+        </table>
+    </form>
+</body>
+</html>
